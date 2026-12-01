@@ -78,3 +78,9 @@ flowchart LR
 ## Verification guide
 
 Review [conversion review.md](app/docs/CONVERSION_REVIEW.md) before changing domain data, public claims, or user-facing workflows.
+
+## Targeted validation and calculation review
+
+From `app/`, `npm run check` runs TypeScript validation, `npm test` prepares SEO assets and runs Vitest, and `npm run test:e2e` invokes Playwright. `npm run verify` runs the Cloudflare build gate (typecheck, tests and Vite build). Browser dependencies may require separate setup.
+
+When changing a unit or formula, record the source, expected result, precision and boundary cases in the conversion review. Treat successful code checks as distinct from validating the underlying measurement convention.
