@@ -12,6 +12,10 @@
 
 </div>
 
+![Napiyo](https://raw.githubusercontent.com/Nischhalsubba/Nischhalsubba/main/assets/card-napiyo.png)
+
+**Role:** Product design & front-end implementation — Nischhal Raj Subba, Freelance Lead Product Designer · **Status:** Live demo · [Open demo](https://napiyo.hinischalsubba.workers.dev/)
+
 ## Overview
 
 **Napiyo** is a land-measurement experience designed around the way land area is discussed and calculated in Nepal. The product should make conversions and measurement relationships easy to inspect instead of forcing users to translate local units into unfamiliar systems first.
